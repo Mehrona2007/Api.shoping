@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "Men's Leather Jacket",
+    "price": 150,
+    "description": "Classic men's leather jacket, perfect for casual and formal wear.",
+    "image": "https://raw.githubusercontent.com/username/repo-name/main/img/jacket1.jpg",
+    "category": "Clothes"
+  },
+  {
+    "id": 2,
+    "name": "Women's Summer Dress",
+    "price": 80,
+    "description": "Light and comfortable summer dress for women.",
+    "image": "https://raw.githubusercontent.com/username/repo-name/main/img/dress1.jpg",
+    "category": "Clothes"
+  },
+  {
+    "id": 3,
+    "name": "Men's Hoodie",
+    "price": 60,
+    "description": "Warm and stylish hoodie for everyday wear.",
+    "image": "https://raw.githubusercontent.com/username/repo-name/main/img/hoodie1.jpg",
+    "category": "Clothes"
+  },
+  {
+    "id": 4,
+    "name": "Women's Blouse",
+    "price": 45,
+    "description": "Elegant blouse suitable for office and casual outings.",
+    "image": "https://raw.githubusercontent.com/username/repo-name/main/img/blouse1.jpg",
+    "category": "Clothes"
+  },
+  {
+    "id": 5,
+    "name": "Men's Jeans",
+    "price": 70,
+    "description": "Classic denim jeans with a modern fit.",
+    "image": "https://raw.githubusercontent.com/username/repo-name/main/img/jeans1.jpg",
+    "category": "Clothes"
+  },
+  {
+    "id": 6,
+    "name": "Women's Skirt",
+    "price": 50,
+    "description": "Comfortable and stylish skirt for everyday wear.",
+    "image": "https://raw.githubusercontent.com/username/repo-name/main/img/skirt1.jpg",
+    "category": "Clothes"
+  },
+  {
+    "id": 7,
+    "name": "Men's T-Shirt",
+    "price": 30,
+    "description": "Casual cotton t-shirt, available in multiple colors.",
+    "image": "https://raw.githubusercontent.com/username/repo-name/main/img/tshirt1.jpg",
+    "category": "Clothes"
+  },
+  {
+    "id": 8,
+    "name": "Women's Jacket",
+    "price": 120,
+    "description": "Lightweight jacket for women, perfect for spring and autumn.",
+    "image": "https://raw.githubusercontent.com/username/repo-name/main/img/jacket2.jpg",
+    "category": "Clothes"
+  },
+  {
+    "id": 9,
+    "name": "Men's Shorts",
+    "price": 35,
+    "description": "Comfortable shorts for summer and sports activities.",
+    "image": "https://raw.githubusercontent.com/username/repo-name/main/img/shorts1.jpg",
+    "category": "Clothes"
+  },
+  {
+    "id": 10,
+    "name": "Women's Cardigan",
+    "price": 60,
+    "description": "Soft and cozy cardigan for casual wear.",
+    "image": "https://raw.githubusercontent.com/username/repo-name/main/img/cardigan1.jpg",
+    "category": "Clothes"
+  }
+];
+
